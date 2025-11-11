@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONE DOLLAR GAME</title>
+    <link rel="stylesheet" href="one-dollar-game.css">
+</head>
+<body>
+    <div class="wrap">
+        <p>You will need to select a number of each coin, if result = $1.00 - <span>YOU WON!</span></p>
+            <h2>Enter number of coins: </h2>
+            <div class="row">
+                <h3>Pennies: </h3>
+                <input id="pennyInput" type="number" min="0" value="0">
+            </div>
+            <div class="row">
+                <h3>Nickels: </h3>
+                <input id="nickelInput" type="number" min="0" value="0">
+            </div>
+            <div class="row">
+                <h3>Dimes: </h3>
+                <input id="dimeInput" type="number" min="0" value="0">
+            </div>
+            <div class="row">
+                <h3>Quarters: </h3>
+                <input id="quarterInput" type="number" min="0" value="0">
+            </div>
+
+            <button id="calc" onclick="checkTotal()">Calculate Total</button>
+
+            <p id="result"></p>
+    </div>
+
+    <script src="one-dollar-game.js"></script>
+</body>
+</html>
